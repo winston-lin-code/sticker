@@ -6,6 +6,6 @@ app = FastAPI(
 )
 app.include_router(stocks_router)
 
-@app.get("/api/health")
-def health_check():
-    return {"status": "ok"}
+@app.get("/")
+def root():
+    return {"message": "MASSIVE API is running!"}
